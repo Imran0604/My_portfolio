@@ -1,34 +1,54 @@
-# ⚡ Cyber-Themed Developer Portfolio
+# Rasheduzzaman Imran — Portfolio
 
-![Portfolio Banner](images/portfolio-logo.png) 
-## 🚀 About The Project
-A fully responsive, high-performance personal portfolio website designed with a **Cyberpunk/Neon aesthetic**. This site showcases my background in Robotics, IoT, and Full-Stack Development.
+Personal portfolio of **Md. Rasheduzzaman Imran**, Robotics & Software Engineer.
 
-**Live Demo:** [Insert Your GitHub Pages Link Here]
+**Live:** [ri11.netlify.app](https://ri11.netlify.app)
 
-## 🛠️ Tech Stack
-* **Frontend:** HTML5, CSS3 (Custom Variables, Flexbox/Grid), JavaScript (ES6+)
-* **Animations:** Intersection Observer API, CSS Keyframes
-* **Libraries:** `tsparticles.js` (for the interactive background)
-* **Icons:** FontAwesome 6
+Plain HTML, CSS and JavaScript. No framework, no build step, no runtime dependencies beyond Google Fonts.
 
-## ✨ Key Features
-* **Interactive UI:** Neon hover effects and "System Online" boot sequences.
-* **Dynamic Particles:** Integrated particle networks representing IoT connections.
-* **Scroll Animations:** Elements reveal themselves as the user scrolls.
-* **Mobile Responsive:** Custom hamburger menu and touch-optimized layout.
+## Structure
 
-## 📂 Sections
-1.  **Hero:** Animated typing text and 3D grid background.
-2.  **About:** Personal bio with interactive timeline cards.
-3.  **Skills:** Hardware & Software proficiency bars.
-4.  **Projects:** Showcase of Drone, AI, and Web Dev projects.
-5.  **Toolbox:** Grid display of languages and tools used.
+```
+index.html              Homepage: hero, featured work, experience, awards, skills, about, contact
+projects.html           All projects, filterable (?filter=robotics | software | ai)
+project-details.html    Case-study template (?id=<project id>)
+404.html                Not-found page (served automatically by Netlify)
+assets/
+  css/main.css          The only stylesheet: design tokens at the top
+  js/data.js            ALL project content: edit this to add or change projects
+  js/main.js            Rendering, filters, navigation, lightbox
+  img/                  WebP images (resized and compressed)
+  cv/                   Résumé PDFs linked from the site
+  og-image.png          Link-preview image (LinkedIn, WhatsApp, etc.)
+resume/                 CV PDFs: CV_for_Software.pdf, CV_for_Robotics.pdf (LaTeX source lives in Overleaf)
+bmh/                    Dumbwaiter 3D model page and AgroBot demo video
+education.html, work.html, learning.html, hobby.html,
+software-projects.html, robotics-projects.html
+                        Redirects from old URLs, so existing links keep working
+```
 
-## 👨‍💻 Author
-**MD. Rasheduzzaman Imran**
-* President, BUP Robotics Club
-* IoT & Drone Engineer
+## Add or edit a project
+
+1. Put a WebP image in `assets/img/` (about 1600px wide or smaller).
+2. Open `assets/js/data.js`, copy an existing project object and edit it.
+   - `featured: 1..6` also shows it on the homepage, in that order.
+   - `caseStudy: false` makes the card link straight to its first link instead of a case study.
+3. Commit and push. Netlify redeploys automatically.
+
+## Update the résumés
+
+1. Edit the CV in Overleaf (pdfLaTeX), recompile and download the PDF into `resume/`.
+2. Copy each PDF into `assets/cv/` under the name the site's Résumé button links to:
+   - `assets/cv/Rasheduzzaman_Imran_CV_Software_AI.pdf`
+   - `assets/cv/Rasheduzzaman_Imran_CV_Robotics.pdf`
+
+## Run locally
+
+```
+python -m http.server 8000
+```
+
+Then open http://localhost:8000.
 
 ---
-*© 2026 Imran. All Rights Reserved.*
+© 2026 Md. Rasheduzzaman Imran

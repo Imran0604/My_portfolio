@@ -1,446 +1,387 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio || Imran</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rasheduzzaman Imran — Robotics &amp; Software Engineer</title>
+  <meta name="description" content="Robotics & Software Engineer from Bangladesh. National Robotics Championship 2026 winner, IEEE-published co-author, and builder of deployed robots, full-stack web platforms and applied-AI tools.">
+  <meta name="theme-color" content="#101113">
+  <link rel="canonical" href="https://ri11.netlify.app/">
 
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
-    <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ri11.netlify.app/">
+  <meta property="og:title" content="Rasheduzzaman Imran — Robotics & Software Engineer">
+  <meta property="og:description" content="Robots deployed for industry, a national robotics title, an IEEE publication, and full-stack platforms in production.">
+  <meta property="og:image" content="https://ri11.netlify.app/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md. Rasheduzzaman Imran",
+    "jobTitle": "Robotics & Software Engineer",
+    "url": "https://ri11.netlify.app/",
+    "image": "https://ri11.netlify.app/assets/img/portrait.webp",
+    "alumniOf": "Bangladesh University of Professionals",
+    "sameAs": [
+      "https://github.com/Imran0604",
+      "https://www.linkedin.com/in/md-rasheduzzaman-imran-8543823a5/"
+    ]
+  }
+  </script>
 </head>
 <body>
-    <!-- NAVBAR -->
-   <nav class="navbar">
-    <div class="container nav-container">
-        <a href="#hero" class="nav-logo">
-            <img src="images/portfolio-logo.png" alt="Logo" class="logo-img">
-            <span>&lt;Imran/&gt;</span>
-        </a>
-        <div class="menu-btn">
-            <i class="fas fa-bars"></i>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-        <ul class="nav-menu">
-            <li><a href="#hero" class="nav-link">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#awards" class="nav-link">Awards</a></li>
-            <li><a href="#toolbox" class="nav-link">Toolbox</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        </div>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Rasheduzzaman Imran, home">
+        <span class="brand-mark" aria-hidden="true">RI</span>
+        <span>Rasheduzzaman Imran</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <details class="menu">
+          <summary class="btn btn-primary"><span data-icon="download"></span><span class="resume-label">Résumé</span><span data-icon="chevron-down" class="icon chev"></span></summary>
+          <div class="menu-panel align-right">
+            <a href="assets/cv/Rasheduzzaman_Imran_CV_Software_AI.pdf" download><strong>Software &amp; AI Engineer</strong><span>Full-stack, web, applied AI · PDF</span></a>
+            <a href="assets/cv/Rasheduzzaman_Imran_CV_Robotics.pdf" download><strong>Robotics Engineer</strong><span>Robotics, embedded, field testing · PDF</span></a>
+          </div>
+        </details>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span data-icon="menu"></span></button>
+      </div>
     </nav>
-    
-    <!-- HERO SECTION -->
-    <section id="hero">
-        <div class="grid-bg"></div>
-        <div class="container hero-content reveal from-bottom">
-            <p class="hero-subtitle">>> SYSTEM_ONLINE</p>
-            <h1 class="hero-title">Hi, I'm <span>Rasheduzzaman Imran</span></h1>
-            
-            <div class="typing-container">
-                <span id="typing-text"></span><span class="cursor">&nbsp;</span>
-            </div>
+  </header>
 
-            <div class="cta-buttons">
-                <a href="#projects" class="btn">View Projects</a>
-                <a href="#contact" class="btn">Contact Me</a>
+  <main id="main">
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <!-- Line-follower track: the robot drives along it as you scroll (signature of the NRC 2026 title) -->
+      <svg class="track" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <path class="track-line" d="M -40 680 C 160 680 220 610 380 625 S 600 690 760 640 L 880 520 L 940 650 C 990 700 1180 690 1240 600 S 1380 400 1480 430" />
+        <path class="track-driven" d="M -40 680 C 160 680 220 610 380 625 S 600 690 760 640 L 880 520 L 940 650 C 990 700 1180 690 1240 600 S 1380 400 1480 430" />
+        <g class="track-bot">
+          <rect x="-13" y="-8" width="22" height="16" rx="3" class="bot-body" />
+          <rect x="9" y="-10" width="5" height="20" rx="2" class="bot-sensor" />
+          <rect x="-10" y="-11" width="8" height="3" rx="1" class="bot-wheel" />
+          <rect x="-10" y="8" width="8" height="3" rx="1" class="bot-wheel" />
+        </g>
+      </svg>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-status"><span class="dot" aria-hidden="true"></span>Open to software, AI and robotics engineering roles</p>
+            <h1 id="hero-title">Rasheduzzaman Imran</h1>
+            <p class="hero-role">
+              <span class="sr-only">Robotics &amp; Software Engineer</span>
+              <span class="role-flip" aria-hidden="true" data-role-flip="Robotics Engineer|Software Engineer|AI Engineer|Robotics &amp; Software Engineer"><span class="role-word">Robotics &amp; Software Engineer</span></span>
+            </p>
+            <p class="hero-lede">
+              I build systems that work outside the demo — autonomous robots delivered to industry,
+              full-stack platforms in production, and applied-AI tools. ICE graduate from
+              Bangladesh University of Professionals.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">View my work <span data-icon="arrow-right"></span></a>
+              <details class="menu">
+                <summary class="btn"><span data-icon="download"></span>Download résumé<span data-icon="chevron-down" class="icon chev"></span></summary>
+                <div class="menu-panel">
+                  <a href="assets/cv/Rasheduzzaman_Imran_CV_Software_AI.pdf" download><strong>Software &amp; AI Engineer</strong><span>Full-stack, web, applied AI · PDF</span></a>
+                  <a href="assets/cv/Rasheduzzaman_Imran_CV_Robotics.pdf" download><strong>Robotics Engineer</strong><span>Robotics, embedded, field testing · PDF</span></a>
+                </div>
+              </details>
             </div>
-        </div> 
+            <p class="hero-links">
+              <a href="https://github.com/Imran0604" target="_blank" rel="noopener"><span data-icon="github"></span>GitHub</a>
+              <a href="https://www.linkedin.com/in/md-rasheduzzaman-imran-8543823a5/" target="_blank" rel="noopener"><span data-icon="linkedin"></span>LinkedIn</a>
+              <a href="mailto:rasheduzzamanimran@gmail.com"><span data-icon="mail"></span>Email</a>
+            </p>
+          </div>
+          <!-- 3D stack of real photos. Click / tap a photo to bring it to the front. -->
+          <div class="stack-wrap stack-wrap--single">
+            <div class="stack" data-stack>
+              <figure class="stack-card">
+                <img src="assets/img/portrait.webp" alt="Portrait of Rasheduzzaman Imran" width="800" height="872" fetchpriority="high" class="obj-top">
+                <figcaption class="stack-cap"><span data-icon="trophy"></span><span><strong>National Champion</strong><small>NRC 2026 · Line Follower</small></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="proof" role="list">
+          <a class="proof-item" role="listitem" href="project-details.html?id=line-follower">
+            <span class="label">Champion</span>
+            <strong>National Robotics Championship 2026</strong>
+            <span>1st of 120 teams, Line Follower</span>
+          </a>
+          <a class="proof-item" role="listitem" href="https://ieeexplore.ieee.org/document/11546424" target="_blank" rel="noopener">
+            <span class="label">Published</span>
+            <strong>IEEE Xplore, QPAIN 2026</strong>
+            <span>Distilled AI models for phishing detection</span>
+          </a>
+          <a class="proof-item" role="listitem" href="#experience">
+            <span class="label">Industry</span>
+            <strong>2 robots delivered to a client</strong>
+            <span>Robotics consultant, KFL / Sona Pahar Resort</span>
+          </a>
+          <a class="proof-item" role="listitem" href="projects.html">
+            <span class="label">Portfolio</span>
+            <strong><span data-project-count>17</span> projects</strong>
+            <span>Across robotics, web and AI</span>
+          </a>
+        </div>
+      </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-    <section id="about">
-        <div class="container">
-            <div id="about-particles" class="section-particles"></div>
-            <h2 class="section-title"><span>About</span> Me</h2>
-            
-            <div class="about-grid">
-                
-                <div class="avatar-container reveal from-left">
-                    <div class="avatar-circle">
-                        <img src="images/imran.jpeg" alt="MD. Rasheduzzaman Imran" class="profile-img">
-                    </div>
-                </div>
-
-                <div class="about-text reveal from-right">
-                    <h3>The Vibe Coder</h3>
-                    <p>
-                        I build smart systems and clean interfaces. Bridging the gap between 
-                        <span class="highlight-cyan">Hardware</span> and 
-                        <span class="highlight-purple">Software</span>.
-                    </p>
-                    <div class="info-grid">
-                        <a href="education.html" class="info-card">
-                            <i class="fas fa-graduation-cap"></i>
-                            <h3>Education</h3>
-                            <p>My Academic Journey >></p>
-                        </a>
-                        <a href="work.html" class="info-card">
-                            <i class="fas fa-code-branch"></i>
-                            <h3>Doing Innovative</h3>
-                            <p>Robotics & Dev Projects >></p>
-                        </a>
-                        <a href="learning.html" class="info-card">
-                            <i class="fas fa-brain"></i>
-                            <h3>Learning</h3>
-                            <p>AI, Stack Upgrades >></p>
-                        </a>
-                        <a href="hobby.html" class="info-card">
-                            <i class="fas fa-gamepad"></i>
-                            <h3>Hobby</h3>
-                            <p>Gaming & Tech >></p>
-                        </a>
-                    </div>
-                </div>
-            </div> <!-- This closes the 2-column grid -->
-
-            <!-- FIXED ALIGNMENT: 3D Gallery Trigger placed below the entire grid -->
-            <div class="gallery-3d-wrapper reveal from-bottom">
-                <div class="gallery-3d-btn" id="view-gallery-3d">
-                    <span>> VIEW_GALLERY <</span>
-                </div>
-            </div>
+    <!-- ============================================================ WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 class="section-title" id="work-title">Robots in the field, software in production</h2>
+            <p class="section-lede">Each project links to a short case study: the problem, what I did, how it works and the result</p>
+          </div>
+          <div class="filters" data-filters role="group" aria-label="Filter projects"></div>
         </div>
+        <p class="sr-only" aria-live="polite" data-filter-status></p>
+        <div class="project-grid" data-project-grid="featured">
+          <noscript><p class="empty">Enable JavaScript to see projects, or <a href="projects.html">open the project list</a>.</p></noscript>
+        </div>
+        <div class="section-cta">
+          <a class="btn" href="projects.html">See all projects <span data-icon="arrow-right"></span></a>
+        </div>
+      </div>
     </section>
 
-    <!-- SKILLS SECTION -->
-    <section id="skills">
-        <div class="container">
-            <div id="iot-particles-1" class="section-particles"></div>
-            <h2 class="section-title"><span>Skill</span> Development</h2>
-            
-            <div class="container reveal from-bottom">
-                <div class="skills-container"> <div class="skill-category">
-                        <div class="skill-header">
-                            <i class="fas fa-laptop-code"></i>
-                            <h3>Web Dev</h3>
-                        </div>
-                        <ul class="skill-list">
-                            <li>HTML/CSS/JS <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div></li>
-                            <li>Node.js <div class="progress-bar"><div class="progress-fill" data-width="50%"></div></div></li>
-                            <li>React <div class="progress-bar"><div class="progress-fill" data-width="70%"></div></div></li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <i class="fas fa-microchip"></i>
-                            <h3>Hardware</h3>
-                        </div>
-                        <ul class="skill-list">
-                            <li>Arduino/C++ <div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div></li>
-                            <li>ESP32 <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div></li>
-                            <li>Sensors & Motors <div class="progress-bar"><div class="progress-fill" data-width="70%"></div></div></li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <i class="fas fa-network-wired"></i>
-                            <h3>IoT & AI</h3>
-                        </div>
-                        <ul class="skill-list">
-                            <li>Firebase <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div></li>
-                            <li>Python <div class="progress-bar"><div class="progress-fill" data-width="60%"></div></div></li>
-                            <li>APIs <div class="progress-bar"><div class="progress-fill" data-width="50%"></div></div></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+    <!-- ============================================================ EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Experience</p>
+            <h2 class="section-title" id="exp-title">Experience &amp; leadership</h2>
+          </div>
         </div>
-    </section>
-    
-    <!-- PROJECTS SECTION -->
-    <section id="projects">
-    <div id="project-particles" class="section-particles"></div>
-
-    <div class="container reveal from-bottom">
-        <h2 class="section-title"><span>Core</span>_Projects</h2>
-        
-        <div class="project-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
-            
-            <div class="showcase-card">
-                <div class="card-image">
-                    <img src="images/webtech.jpg" alt="Software Projects">
-                    <div class="card-overlay">
-                        <a href="software-projects.html" class="view-link"><i class="fas fa-folder-open"></i></a>
-                    </div>
-                </div>
-                <div class="card-content" style="text-align: center;">
-                    <h3>Software & AI Systems</h3>
-                    <div class="tech-tags" style="justify-content: center;">
-                        <span>Web Dev</span><span>AI / NLP</span><span>Simulation</span>
-                    </div>
-                    <p style="margin-bottom: 20px;">Explore my intelligent software solutions, from campus maintenance hubs to AI career systems.</p>
-                    <a href="software-projects.html" class="btn">View Software Projects</a>
-                </div>
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-when">Apr 2026 — Present<br><span class="pill">Contract</span></div>
+            <div>
+              <h3>Robotics Engineering Consultant</h3>
+              <p class="tl-org"><a href="https://www.kfl.com.bd/" target="_blank" rel="noopener">Karnaphuli Fishmeal Limited (KFL)</a> / Sona Pahar Resort · Chattogram</p>
+              <ul class="tl-list">
+                <li>Contracted to deliver two automation systems for the resort: a multi-floor <a href="project-details.html?id=dumbwaiter">automated dumbwaiter</a> and <a href="project-details.html?id=pond-cleaner">Aqua-Guardian</a>, an autonomous pond surface-cleaning robot.</li>
+                <li>Led hardware commissioning, multi-cycle stress testing and safety-protocol compliance, validating mechanical interlocks and fail-safe stop repeatability under continuous operating loads.</li>
+                <li>Coordinated build teams and handed both systems over to the client site.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas"><li>Industrial automation</li><li>Commissioning</li><li>Safety testing</li><li>Team leadership</li></ul>
             </div>
-
-            <div class="showcase-card">
-                <div class="card-image">
-                    <img src="images/robotics.jpg" alt="Robotics Projects">
-                    <div class="card-overlay">
-                        <a href="robotics-projects.html" class="view-link"><i class="fas fa-microchip"></i></a>
-                    </div>
-                </div>
-                <div class="card-content" style="text-align: center;">
-                    <h3>Robotics & IoT</h3>
-                    <div class="tech-tags" style="justify-content: center;">
-                        <span>Drones</span><span>Sensors</span><span>Hardware</span>
-                    </div>
-                    <p style="margin-bottom: 20px;">Discover my physical engineering builds, featuring custom surveillance drones and smart systems.</p>
-                    <a href="robotics-projects.html" class="btn">View Robotics Projects</a>
-                </div>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-when">Sep 2025 — Jul 2026</div>
+            <div>
+              <h3>President</h3>
+              <p class="tl-org">BUP Robotics Club · Bangladesh University of Professionals</p>
+              <ul class="tl-list">
+                <li>Led the club's executive committee, budget and industry collaborations.</li>
+                <li>Organised <strong>Circuit Clash 1.0</strong>, a national robotics competition with teams from across Bangladesh.</li>
+                <li>Ran technical workshops and mentoring for members; led competition teams to national podium finishes.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas"><li>Leadership</li><li>Event management</li><li>Mentoring</li></ul>
             </div>
-
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-when">2026</div>
+            <div>
+              <h3>Research co-author</h3>
+              <p class="tl-org">IEEE QPAIN 2026 · hosted at CUET</p>
+              <ul class="tl-list">
+                <li>Co-authored and presented “Deploying Distilled AI Models for Email Phishing Detection”, published on IEEE Xplore.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas"><li>Knowledge distillation</li><li>NLP</li><li>Cybersecurity</li></ul>
             </div>
-        </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <!-- WORK EXPERIENCE SECTION -->
-    <section id="experience" style="padding: 5rem 0; background-color: #0a0a0a; border-top: 1px solid rgba(0, 243, 255, 0.1);">
-        <div class="container reveal from-bottom">
-            <h2 class="section-title">Professional <span>Experience</span></h2>
-            
-            <div class="track-grid" style="margin-top: 3rem;">
-                
-                <!-- KFL Consulting Role (Full Width spanning both columns) -->
-                <div class="track-card track-full-width">
-                    <div class="track-icon" style="color: var(--neon-purple); border-color: rgba(188, 19, 254, 0.3); background: rgba(188, 19, 254, 0.05);">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <div class="track-content">
-                        <div class="track-header" style="justify-content: space-between; width: 100%;">
-                            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                                <h3>Robotics Engineering Consultant <span style="font-size: 0.75rem; font-family: var(--font-code); border: 1px solid var(--neon-purple); padding: 2px 10px; border-radius: 20px; color: var(--neon-purple); vertical-align: middle;">Contract</span></h3>
-                            </div>
-                            <span class="award-meta" style="color: var(--text-muted); margin: 0;">Apr 2026 — Present</span>
-                        </div>
-                        <span class="award-meta" style="color: var(--neon-cyan); margin-bottom: 1rem; display: block;"><a href="https://www.kfl.com.bd/" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dashed var(--neon-cyan); transition: 0.3s;">Karnaphuli Fishmeal Limited (KFL)</a> / Sona Pahar Resort | Chattogram, BD</span>
-                        
-                        <ul style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-left: 20px; list-style-type: square;">
-                            <li style="margin-bottom: 0.5rem;">Contracted to architect and deploy industrial automation systems, delivering an automated multi-floor dumbwaiter system and an aquatic surface-cleaning robotic platform for resort pond maintenance.</li>
-                            <li>Conducted hardware commissioning, multi-cycle stress testing, and safety-protocol compliance, validating mechanical interlocks and fail-safe stop repeatability under continuous operational loads.</li>
-                        </ul>
-                    </div>
-                </div>
-
-            </div>
+    <!-- ============================================================ AWARDS -->
+    <section class="section" id="awards" aria-labelledby="awards-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Recognition</p>
+            <h2 class="section-title" id="awards-title">Publication &amp; awards</h2>
+          </div>
         </div>
+
+        <article class="feature-pub reveal">
+          <span class="badge-icon" aria-hidden="true"><span data-icon="file-text"></span></span>
+          <div>
+            <h3>Deploying Distilled AI Models for Email Phishing Detection</h3>
+            <p>IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence and Networking (QPAIN 2026) · N. Jahan, <strong>R. Imran</strong>, M. M. Jahan, M. H. Porag, T. M. S. Sazzad</p>
+          </div>
+          <a class="btn" href="https://ieeexplore.ieee.org/document/11546424" target="_blank" rel="noopener">Read on IEEE Xplore <span data-icon="external"></span></a>
+        </article>
+
+        <div class="awards-grid">
+          <figure class="award-photo reveal">
+            <img src="assets/img/nrc-2026-ceremony.webp" alt="Our team receiving the National Robotics Championship 2026 champion award on stage" loading="lazy" width="1600" height="1067">
+            <figcaption>Receiving the Line Follower championship at NRC 2026, IUBAT</figcaption>
+          </figure>
+          <ul class="award-list reveal">
+            <li><span class="place gold">Champion</span><div><strong>National Robotics Championship 2026 — Line Follower</strong><span>IUBAT · Nov 2026 · 1st of 120 teams</span></div></li>
+            <li><span class="place">Runner-up</span><div><strong>National Robotics Championship 2025 — Robo-Soccer</strong><span>BUBT · Jul 2025</span></div></li>
+            <li><span class="place">Runner-up</span><div><strong>MIE ROBOLUTION 1.0 — Robo-Soccer</strong><span>CUET · Jul 2025</span></div></li>
+            <li><span class="place">3rd place</span><div><strong>RRC 2.0 National Arena — Robo-Soccer</strong><span>AUST · Aug 2025</span></div></li>
+            <li><span class="place">4th place</span><div><strong>Technocrats V.2 — Robo-Soccer</strong><span>2025</span></div></li>
+            <li><span class="place">5th place</span><div><strong>Independence Day Programming Contest</strong><span>MIST · 2023</span></div></li>
+            <li><span class="place">Exhibited</span><div><strong>Bangladesh Innovation Fair 2026 — AgroBot</strong><span>Precision-agriculture rover</span></div></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-   <!-- AWARDS & MILESTONES SECTION -->
-    <section id="awards" style="padding: 5rem 0; background-color: var(--bg-dark);">
-        <div class="container reveal from-bottom">
-            <h2 class="section-title">Track record & <span>milestones</span></h2>
-            
-            <div class="awards-container">
-                <!-- 6. Research Paper (Clickable Link) -->
-                <div class="award-card">
-                    <div class="award-icon"><i class="fas fa-file-alt" style="color: #00d2ff;"></i></div>
-                    <div class="award-content" style="flex-grow: 1;">
-                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                            <h3 style="margin: 0;">
-                                <a href="https://ieeexplore.ieee.org/abstract/document/11546424" target="_blank" style="color: inherit; text-decoration: none; transition: 0.3s;">
-                                    Deploying Distilled AI Models for Email Phishing Detection <i class="fas fa-external-link-alt" style="font-size: 0.8rem; color: var(--neon-cyan); margin-left: 5px;"></i>
-                                </a> 
-                            </h3>
-                            <span style="font-size: 0.75rem; border: 1px solid #00d2ff; padding: 2px 10px; border-radius: 20px; color: #00d2ff; white-space: nowrap;">Research Paper</span>
-                        </div>
-                        <span class="award-meta" style="margin-top: 8px;">IEEE Xplore | July 2026</span>
-                        <p>A study on applying knowledge-distilled language models to email phishing detection, trading model size for deployable inference cost without surrendering classification accuracy.</p>
-                    </div>
-                </div>
-
-                <!-- 1. NRC 2026 Champion -->
-                <div class="award-card">
-                    <div class="award-icon"><i class="fas fa-crown" style="color: #FFD700;"></i></div>
-                    <div class="award-content" style="flex-grow: 1;">
-                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                            <h3 style="margin: 0;">National Robotics Championship (NRC) 2026</h3>
-                            <span style="font-size: 0.75rem; border: 1px solid #FFD700; padding: 2px 10px; border-radius: 20px; color: #FFD700; white-space: nowrap; background: rgba(255, 215, 0, 0.1);">Champion</span>
-                        </div>
-                        <span class="award-meta" style="margin-top: 8px;">IUBAT | November 2026 | Team "বর্গীয়_জ"</span>
-                        <p>Crowned National Champion in the Line Follower Robot segment, outperforming 120 competing teams across the country.</p>
-                    </div>
-                </div>
-
-                <!-- 1. MIE ROBOLUTION -->
-                <div class="award-card">
-                    <div class="award-icon"><i class="fas fa-trophy" style="color: #FFD700;"></i></div>
-                    <div class="award-content" style="flex-grow: 1;">
-                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                            <h3 style="margin: 0;">MIE ROBOLUTION 1.0</h3>
-                            <span style="font-size: 0.75rem; border: 1px solid #FFD700; padding: 2px 10px; border-radius: 20px; color: #FFD700; white-space: nowrap;">Runner-up</span>
-                        </div>
-                        <span class="award-meta" style="margin-top: 8px;">CUET | July 2025 | Team "Sudo-Bot"</span>
-                        <p>Runner-up at the national mechatronics challenge in the Robo-Soccer segment.</p>
-                    </div>
-                </div>
-
-                <!-- 2. National Robotics Championship -->
-                <div class="award-card">
-                    <div class="award-icon"><i class="fas fa-trophy" style="color: #FFD700;"></i></div>
-                    <div class="award-content" style="flex-grow: 1;">
-                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                            <h3 style="margin: 0;">National Robotics Championship 2025</h3>
-                            <span style="font-size: 0.75rem; border: 1px solid #FFD700; padding: 2px 10px; border-radius: 20px; color: #FFD700; white-space: nowrap;">Runner-up</span>
-                        </div>
-                        <span class="award-meta" style="margin-top: 8px;">BUBT | July 2025 | Team "Null_Machine"</span>
-                        <p>Runner-up at the national mechatronics challenge in the Robo-Soccer segment.</p>
-                    </div>
-                </div>
-
-                <!-- 3. RRC 2.0 -->
-                <div class="award-card">
-                    <div class="award-icon"><i class="fas fa-trophy" style="color: #FFD700;"></i></div>
-                    <div class="award-content" style="flex-grow: 1;">
-                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                            <h3 style="margin: 0;">RRC 2.0 National Arena</h3>
-                            <span style="font-size: 0.75rem; border: 1px solid #FFD700; padding: 2px 10px; border-radius: 20px; color: #FFD700; white-space: nowrap;">3rd Place</span>
-                        </div>
-                        <span class="award-meta" style="margin-top: 8px;">AUST | August 2025 | Team "Sudo-Bot"</span>
-                        <p>Third nationally, with structural kinematics tuned for aggressive omnidirectional manoeuvres.</p>
-                    </div>
-                </div>
-
-                <!-- . Independence Day Contest -->
-                <div class="award-card">
-                    <div class="award-icon"><i class="fas fa-laptop-code" style="color: #ff4d4d;"></i></div>
-                    <div class="award-content" style="flex-grow: 1;">
-                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                            <h3 style="margin: 0;">Independence Day Programming Contest</h3>
-                            <span style="font-size: 0.75rem; border: 1px solid #ff4d4d; padding: 2px 10px; border-radius: 20px; color: #ff4d4d; white-space: nowrap;">5th Place</span>
-                        </div>
-                        <span class="award-meta" style="margin-top: 8px;">MIST | 2023 | Team "Bup Data-Troops"</span>
-                        <p>Secured 5th place at the MIST competitive programming contest.</p>
-                    </div>
-                </div>
-            </div>
+    <!-- ============================================================ SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Skills</p>
+            <h2 class="section-title" id="skills-title">What I work with</h2>
+            <p class="section-lede">Grouped by how I use them. Every item here appears in a project above.</p>
+          </div>
         </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3><span data-icon="cpu"></span>Robotics &amp; embedded</h3>
+            <ul class="tags"><li>ESP32</li><li>Arduino</li><li>Raspberry Pi</li><li>Embedded C / C++</li><li>PID control</li><li>PWM motor drivers (L298N, BTS7960)</li><li>Sensor integration</li><li>GPS &amp; telemetry</li><li>Proteus</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span data-icon="shield-check"></span>Testing &amp; commissioning</h3>
+            <ul class="tags"><li>Hardware commissioning</li><li>Multi-cycle stress testing</li><li>Safety interlock validation</li><li>Pre-/post-flight checklists</li><li>Field trials</li><li>Fault logging</li><li>Test data capture</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span data-icon="code"></span>Software &amp; web</h3>
+            <ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>JWT auth</li><li>PostgreSQL</li><li>MongoDB</li><li>MySQL</li><li>Tailwind CSS</li><li>C++</li><li>Java</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span data-icon="sparkles"></span>AI &amp; data</h3>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>pandas</li><li>NumPy</li><li>NLP / TF-IDF</li><li>Knowledge distillation</li><li>LLM APIs (Gemini)</li><li>Prompt engineering</li></ul>
+          </div>
+        </div>
+        <div class="skill-group skill-group-wide reveal">
+          <h3><span data-icon="wrench"></span>Tools</h3>
+          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>Postman</li><li>Supabase</li><li>Vercel</li><li>Netlify</li><li>Render</li><li>cPanel</li><li>LaTeX</li><li>AI-assisted development</li></ul>
+        </div>
+      </div>
     </section>
 
-    <!-- TOOLBOX SECTION -->
-   <section id="toolbox">
-        <div class="container reveal from-bottom">
-            <div id="iot-particles-2" class="section-particles"></div>
-            <h2 class="section-title"><span>Development</span> Toolkit</h2>
-            
-            <div class="tool-category">
-                <h3 class="tool-category-title">Languages</h3>
-                <div class="toolbox-grid">
-                    <div class="tool-card"><span class="icon-text">C++</span><div class="tool-name">C++</div></div>
-                    <div class="tool-card"><span class="icon-text">C</span><div class="tool-name">C</div></div>
-                    <div class="tool-card"><i class="fab fa-java" style="color: #007396;"></i><div class="tool-name">Java</div></div>
-                    <div class="tool-card"><i class="fab fa-js" style="color: #f7df1e;"></i><div class="tool-name">JavaScript</div></div>
-                    <div class="tool-card"><i class="fab fa-python" style="color: #3776ab;"></i><div class="tool-name">Python</div></div>
-                    <div class="tool-card"><i class="fab fa-html5" style="color: #e34c26;"></i><div class="tool-name">HTML5</div></div>
-                    <div class="tool-card"><i class="fab fa-css3-alt" style="color: #264de4;"></i><div class="tool-name">CSS3</div></div>
-                </div>
-            </div>
-
-            <div class="tool-category">
-                <h3 class="tool-category-title">Frameworks</h3>
-                <div class="toolbox-grid">
-                    <div class="tool-card"><i class="fab fa-react" style="color: #61DAFB;"></i><div class="tool-name">React</div></div>
-                    <div class="tool-card"><i class="fab fa-bootstrap" style="color: #7952b3;"></i><div class="tool-name">Bootstrap</div></div>
-                    <div class="tool-card"><i class="fas fa-wind" style="color: #38bdf8;"></i><div class="tool-name">TailwindCSS</div></div>
-                </div>
-            </div>
-
-            <div class="tool-category">
-                <h3 class="tool-category-title">Backend & Databases</h3>
-                <div class="toolbox-grid">
-                    <div class="tool-card"><i class="fab fa-node-js" style="color: #339933;"></i><div class="tool-name">Node.js</div></div>
-                    <div class="tool-card"><i class="fas fa-database" style="color: #47A248;"></i><div class="tool-name">MongoDB</div></div>
-                    <div class="tool-card"><i class="fas fa-server" style="color: #00758F;"></i><div class="tool-name">MySQL</div></div>
-                    <div class="tool-card"><i class="fas fa-fire" style="color: #FFA611;"></i><div class="tool-name">Firebase</div></div>
-                </div>
-            </div>
-
-            <div class="tool-category">
-                <h3 class="tool-category-title">AI & Data Libraries</h3>
-                <div class="toolbox-grid">
-                    <div class="tool-card"><i class="fas fa-table" style="color: #150458;"></i><div class="tool-name">Pandas</div></div>
-                    <div class="tool-card"><i class="fas fa-calculator" style="color: #013243;"></i><div class="tool-name">Numpy</div></div>
-                    <div class="tool-card"><i class="fas fa-brain" style="color: #F7931E;"></i><div class="tool-name">Scikit-Learn</div></div>
-                    <div class="tool-card"><i class="fas fa-network-wired" style="color: #FF6F00;"></i><div class="tool-name">TensorFlow</div></div>
-                    <div class="tool-card"><i class="fas fa-sparkles" style="color: #8E75B2;"></i><div class="tool-name">Google Gemini</div></div>
-                </div>
-            </div>
-
-            <div class="tool-category">
-                <h3 class="tool-category-title">Tools</h3>
-                <div class="toolbox-grid">
-                    <div class="tool-card"><i class="fab fa-git-alt" style="color: #F05032;"></i><div class="tool-name">Git</div></div>
-                    <div class="tool-card"><i class="fab fa-github" style="color: #fff;"></i><div class="tool-name">GitHub</div></div>
-                    <div class="tool-card"><i class="fas fa-space-shuttle" style="color: #FF6C37;"></i><div class="tool-name">Postman</div></div>
-                    <div class="tool-card"><i class="fas fa-cloud" style="color: #00C7B7;"></i><div class="tool-name">Netlify</div></div>
-                    <div class="tool-card"><i class="fas fa-file-code" style="color: #008000;"></i><div class="tool-name">LaTeX</div></div>
-                    <div class="tool-card"><i class="fab fa-trello" style="color: #0052CC;"></i><div class="tool-name">Trello</div></div>
-                    <div class="tool-card"><i class="fab fa-discord" style="color: #5865F2;"></i><div class="tool-name">Discord</div></div>
-                    <div class="tool-card"><i class="fas fa-microchip" style="color: #00979d;"></i><div class="tool-name">Arduino</div></div>
-                    <div class="tool-card"><span class="icon-text">ESP</span><div class="tool-name">ESP32</div></div>
-                    <div class="tool-card"><i class="fas fa-code" style="color: #007acc;"></i><div class="tool-name">VS Code</div></div>
-                </div>
-            </div>
-
+    <!-- ============================================================ ABOUT + EDUCATION -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2 class="section-title" id="about-title">Hardware and software, one engineer</h2>
+          </div>
         </div>
+        <div class="about-grid">
+          <div class="prose reveal">
+            <p>I'm an Information &amp; Communication Engineering graduate from <strong>Bangladesh University of Professionals</strong>. My work sits where software meets hardware: I've led robotics teams from first prototype to a <strong>national title</strong> and to <strong>paid client deployments</strong>, and I build the web platforms and AI tools that sit around them.</p>
+            <p>What I care about is systems that keep working after the demo — tested over many cycles, documented, and handed over cleanly. That habit comes from commissioning machines people actually rely on.</p>
+            <p>As President of the BUP Robotics Club I ran a national competition, managed a budget and mentored new members. Away from the bench I've captained Dhaka Division age-group cricket teams (U-16, U-18), and I like cycling and travelling.</p>
+
+            <h3 class="prose-sub">Education</h3>
+            <ul class="edu-list">
+              <li class="edu-item">
+                <img src="assets/img/logo-bup.webp" alt="" width="56" height="56" loading="lazy">
+                <div><h3>Bangladesh University of Professionals</h3><p>BSc in Information &amp; Communication Engineering</p></div>
+                <div class="edu-meta"><strong>CGPA 3.44</strong>2022 — 2026</div>
+              </li>
+              <li class="edu-item">
+                <img src="assets/img/logo-acc.webp" alt="" width="56" height="56" loading="lazy">
+                <div><h3>Adamjee Cantonment College</h3><p>Higher Secondary Certificate (HSC)</p></div>
+                <div class="edu-meta"><strong>GPA 5.00</strong>2020</div>
+              </li>
+              <li class="edu-item">
+                <img src="assets/img/logo-acps.webp" alt="" width="56" height="56" loading="lazy">
+                <div><h3>Adamjee Cantonment Public School</h3><p>Secondary School Certificate (SSC)</p></div>
+                <div class="edu-meta"><strong>GPA 5.00</strong>2018</div>
+              </li>
+            </ul>
+          </div>
+          <div class="about-photos reveal">
+            <figure>
+              <img src="assets/img/circuit-clash.webp" alt="Speaking at the Circuit Clash 1.0 closing ceremony" loading="lazy" width="1400" height="1865" class="focus-top">
+              <figcaption>Closing ceremony, Circuit Clash 1.0</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/agrobot-fair.webp" alt="Team with the AgroBot poster at Bangladesh Innovation Fair 2026" loading="lazy" width="1200" height="1200">
+              <figcaption>Bangladesh Innovation Fair 2026</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/agrobot-team.webp" alt="The AgroBot team with the rover at the Bangladesh University of Professionals stall" loading="lazy" width="1200" height="1600">
+              <figcaption>AgroBot team at the BUP stall</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/innovation-fair-portrait.webp" alt="Rasheduzzaman Imran at Bangladesh Innovation Fair 2026" loading="lazy" width="960" height="1280" class="focus-face">
+              <figcaption>At Bangladesh Innovation Fair 2026</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/cricket.webp" alt="Cricket team with tournament trophy" loading="lazy" width="1400" height="1050">
+              <figcaption>Tournament win, cricket</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-        <div class="container reveal from-bottom">
-            <h2 class="section-title"><span>Establish</span> Link</h2>
-            <div class="contact-box">
-                <p>Have an idea? Let's build something impossible.</p>
-                
-                <div class="contact-email">
-                    <span id="email-text">rasheduzzamanimran98@gmail.com</span>
-                    <button class="copy-btn" id="copyBtn">
-                        <i class="far fa-copy"></i>
-                    </button>
-                </div>
-
-                <div class="social-links">
-                    <a href="https://github.com/Imran0604" class="social-icon"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/md-rasheduzzaman-imran-8543823a5/" class="social-icon"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://www.facebook.com/Imran.ri11" class="social-icon"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
+    <!-- ============================================================ CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's talk</h2>
+          <p>I'm looking for Software Engineer, AI Engineer and Robotics Engineer roles. The fastest way to reach me is email.</p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:rasheduzzamanimran@gmail.com">rasheduzzamanimran@gmail.com</a>
+            <button class="btn btn-ghost" type="button" data-copy="rasheduzzamanimran@gmail.com" data-status="#copy-status"><span data-icon="copy"></span><span>Copy</span></button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          <div class="contact-links">
+            <a class="btn" href="https://www.linkedin.com/in/md-rasheduzzaman-imran-8543823a5/" target="_blank" rel="noopener"><span data-icon="linkedin"></span>LinkedIn</a>
+            <a class="btn" href="https://github.com/Imran0604" target="_blank" rel="noopener"><span data-icon="github"></span>GitHub</a>
+          </div>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- LIGHTBOX MODAL (The invisible popup viewer) -->
-    <div id="lightbox-modal" class="lightbox">
-        <span class="close-lightbox">&times;</span>
-        <div class="lightbox-content-wrapper">
-            <img id="lightbox-img" src="" alt="Expanded View">
-            <div id="lightbox-caption"></div>
-        </div>
-        <a class="prev-lightbox"><i class="fas fa-chevron-left"></i></a>
-        <a class="next-lightbox"><i class="fas fa-chevron-right"></i></a>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span data-year>2026</span> Md. Rasheduzzaman Imran</p>
+      <p class="footer-links"><a href="projects.html">Projects</a><a href="https://github.com/Imran0604" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/md-rasheduzzaman-imran-8543823a5/" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
+  </footer>
 
-    <!-- FOOTER -->
-    <footer>
-    <div class="container footer-content">
-        <div class="footer-left">
-            <p>&copy; 2026 MD. Rasheduzzaman Imran. All rights reserved.</p>
-        </div>
-        <div class="footer-right">
-            <p>System Status: <span class="status-ok">ONLINE</span></p>
-        </div>
-     </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
