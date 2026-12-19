@@ -1,0 +1,17 @@
+# Old URLs from previous versions of the site, including links printed on older CVs.
+/project-details.html  id=:id  /projects/:id/  301
+/project-details.html          /projects/      301
+/projects.html                 /projects/      301
+/software-projects.html        /projects/?filter=software  301
+/software-projects             /projects/?filter=software  301
+/robotics-projects.html        /projects/?filter=robotics  301
+/robotics-projects             /projects/?filter=robotics  301
+/education.html                /about/#education  301
+/education                     /about/#education  301
+/learning.html                 /about/#skills     301
+/learning                      /about/#skills     301
+/hobby.html                    /about/            301
+/hobby                         /about/            301
+/work.html                     /#experience       301
+/work                          /#experience       301
+/index.html                    /                  301

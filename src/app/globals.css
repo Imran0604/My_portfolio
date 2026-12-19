@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------- Design tokens
+   Dark editorial palette with one warm gold accent. Use them as Tailwind
+   utilities: bg-surface, text-muted, border-line, text-accent, ... */
+@theme {
+  --color-bg: #101113;
+  --color-raised: #17191d;
+  --color-surface: #1c1f26;
+  --color-surface-2: #22262f;
+  --color-line: #2a2e36;
+  --color-line-strong: #3b4049;
+  --color-fg: #f6f5f4;
+  --color-muted: #afb0b1;
+  --color-subtle: #8d8f8c; /* palette's #5d605b is too faint for text: kept as "quiet" for hairlines */
+  --color-quiet: #5d605b;
+  --color-accent: #e3b23c;
+  --color-accent-hover: #ebc261;
+  --color-ink: #111111;
+  --color-ok: #4ade80;
+
+  --font-sans: var(--font-plex), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------------------------------------------------------------- Base */
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { line-height: 1.2; font-weight: 500; letter-spacing: -0.01em; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-accent); color: var(--color-ink); }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; border-radius: 4px; }
+}
+
+/* ---------------------------------------------------------------- Shared pieces */
+@layer components {
+  .container-page { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: 20px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 44px; padding: 10px 18px; border-radius: 6px;
+    border: 1px solid var(--color-line-strong); color: var(--color-fg);
+    font-size: 0.875rem; font-weight: 500; line-height: 1; cursor: pointer;
+    transition: background-color 150ms, border-color 150ms, color 150ms, transform 150ms;
+  }
+  .btn:hover { background: var(--color-surface); border-color: var(--color-muted); }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-ink); }
+  .btn-primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); color: var(--color-ink); }
+
+  .tag {
+    font: 500 0.75rem/16px var(--font-mono); padding: 4px 8px; border-radius: 4px;
+    background: var(--color-raised); border: 1px solid var(--color-line); color: var(--color-muted);
+  }
+  .eyebrow { font-size: 0.875rem; font-weight: 500; color: var(--color-muted); margin-bottom: 8px; }
+  .link-quiet { color: var(--color-muted); transition: color 150ms; }
+  .link-quiet:hover { color: var(--color-fg); }
+}
+
+/* ---------------------------------------------------------------- 3D reveal on scroll
+   Elements start tilted back on their baseline and rise into place once. */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 600ms var(--ease-soft), transform 700ms var(--ease-soft); }
+.reveal.reveal-3d { transform: perspective(800px) rotateX(24deg) translateY(16px); transform-origin: 50% 100%; }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* Title flip (hero) */
+.role-word { display: inline-block; transform-origin: 50% 50% -0.6em; backface-visibility: hidden; transition: transform 360ms var(--ease-soft), opacity 360ms var(--ease-soft); }
+.role-word.is-out { transform: rotateX(90deg); opacity: 0; transition-duration: 220ms; transition-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+.role-word.is-in-start { transform: rotateX(-90deg); opacity: 0; transition: none; }
+
+/* Tilt: cards and the portrait lean toward the cursor (values set from JS) */
+.tilt { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 500ms var(--ease-soft); }
+.tilt.is-tilting { transition: transform 120ms linear; }
+
+/* ---------------------------------------------------------------- Page transitions
+   React <ViewTransition> + the browser View Transitions API. Pages crossfade
+   with a slight rise; a project photo morphs into its case-study cover. */
+@keyframes vt-fade-out { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes vt-fade-in { from { opacity: 0; transform: translateY(10px); } }
+::view-transition-old(.page) { animation: 180ms ease-in both vt-fade-out; }
+::view-transition-new(.page) { animation: 360ms var(--ease-soft) 120ms both vt-fade-in; }
+::view-transition-group(.morph) { animation-duration: 420ms; animation-timing-function: var(--ease-soft); }
+
+/* ---------------------------------------------------------------- Reduced motion: still, readable, complete */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  .reveal, .reveal.reveal-3d { opacity: 1; transform: none; }
+  .tilt { transform: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+@media print {
+  header, footer, canvas { display: none !important; }
+  body { background: #fff; color: #000; }
+}
+
+/* Hero portrait flies in from depth on first load */
+@keyframes portrait-in {
+  from { opacity: 0; transform: perspective(1200px) translate3d(0, 40px, -260px) rotateY(-28deg); }
+}
+.portrait-in { animation: portrait-in 1000ms var(--ease-soft) 150ms both; }
